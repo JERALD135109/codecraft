@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "label": "Projects",
+      "value": 100,
+      "suffix": "+"
+    },
+    {
+      "label": "Clients",
+      "value": 50,
+      "suffix": "+"
+    },
+    {
+      "label": "Countries",
+      "value": 20,
+      "suffix": "+"
+    },
+    {
+      "label": "Client Satisfaction",
+      "value": 99,
+      "suffix": "%"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "q": "How long does a typical project take?",
+      "a": "Landing pages take 1\u20132 weeks, business websites 2\u20134 weeks, and custom platforms 8\u201316 weeks. We provide a detailed timeline after the discovery call."
+    },
+    {
+      "q": "Do you provide hosting and domain?",
+      "a": "Yes. Professional and Business plans include one year of hosting and domain. Enterprise plans include full cloud infrastructure setup."
+    },
+    {
+      "q": "Can I request changes after delivery?",
+      "a": "Absolutely. Every plan includes revisions, and Business/Enterprise plans include unlimited revisions during the project."
+    },
+    {
+      "q": "Do you work with international clients?",
+      "a": "Yes \u2014 we support international clients with multi-currency quoting (INR, USD, EUR, GBP, and more) and work remotely."
+    },
+    {
+      "q": "What technologies do you use?",
+      "a": "We use modern stacks: React, Next.js, Node.js, Python, Flutter, PostgreSQL, MongoDB, and cloud platforms like AWS, Azure, and GCP."
+    },
+    {
+      "q": "Do you offer maintenance after launch?",
+      "a": "Yes. Plans include 30 days to 12 months of maintenance, and we offer ongoing care packages for continued support."
+    },
+    {
+      "q": "How does the quotation system work?",
+      "a": "Use our live quotation generator to select your requirements. It instantly calculates a price with GST, discounts, and multi-currency support. You can download a PDF or send it via WhatsApp."
+    },
+    {
+      "q": "Can you integrate AI into my existing product?",
+      "a": "Yes. We specialize in AI automation, chatbots, RAG systems, and custom model integration with existing platforms."
+    }
+  ]
+}

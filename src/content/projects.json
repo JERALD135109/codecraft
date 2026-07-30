@@ -1,0 +1,212 @@
+{
+  "items": [
+    {
+      "id": "nova-fintech",
+      "title": "Nova Fintech Platform",
+      "category": "Website",
+      "image": "https://images.pexels.com/photos/7681091/pexels-photo-7681091.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "description": "A modern fintech dashboard with real-time analytics, payments, and multi-currency wallets for a fast-growing startup.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Stripe",
+        "Tailwind"
+      ],
+      "duration": "10 weeks",
+      "budget": "$18,000",
+      "review": {
+        "text": "CodeCraft delivered beyond our expectations. The platform is fast, beautiful, and our conversion jumped 40%.",
+        "author": "Aarav Mehta",
+        "role": "CEO, Nova",
+        "rating": 5
+      },
+      "liveUrl": "#",
+      "githubUrl": "#"
+    },
+    {
+      "id": "lumen-ai",
+      "title": "Lumen AI Assistant",
+      "category": "AI",
+      "image": "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "description": "An AI support assistant with RAG over company docs, reducing support tickets by 60% for a SaaS company.",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "OpenAI",
+        "Pinecone",
+        "React"
+      ],
+      "duration": "6 weeks",
+      "budget": "$9,500",
+      "review": {
+        "text": "The AI assistant handles 70% of queries automatically. Incredible ROI.",
+        "author": "Sofia Rossi",
+        "role": "Head of Support, Lumen",
+        "rating": 5
+      },
+      "liveUrl": "#",
+      "githubUrl": "#"
+    },
+    {
+      "id": "bloom-ecommerce",
+      "title": "Bloom Store",
+      "category": "Website",
+      "image": "https://images.pexels.com/photos/5632400/pexels-photo-5632400.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "description": "A premium e-commerce store for a botanical brand with custom checkout, subscriptions, and inventory.",
+      "technologies": [
+        "Next.js",
+        "Shopify",
+        "Stripe",
+        "Tailwind"
+      ],
+      "duration": "8 weeks",
+      "budget": "$12,000",
+      "review": {
+        "text": "Sales doubled in three months. The store is gorgeous and fast.",
+        "author": "Emma Chen",
+        "role": "Founder, Bloom",
+        "rating": 5
+      },
+      "liveUrl": "#",
+      "githubUrl": "#"
+    },
+    {
+      "id": "pulse-fitness",
+      "title": "Pulse Fitness App",
+      "category": "App",
+      "image": "https://images.pexels.com/photos/4498362/pexels-photo-4498362.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "description": "A cross-platform fitness app with workout tracking, AI coaching, and social challenges.",
+      "technologies": [
+        "Flutter",
+        "Firebase",
+        "TensorFlow",
+        "Node.js"
+      ],
+      "duration": "14 weeks",
+      "budget": "$24,000",
+      "review": {
+        "text": "Our users love it. 4.9 rating on the App Store within a month.",
+        "author": "Marcus Lee",
+        "role": "Product Lead, Pulse",
+        "rating": 5
+      },
+      "liveUrl": "#",
+      "githubUrl": "#"
+    },
+    {
+      "id": "atlas-brand",
+      "title": "Atlas Brand Identity",
+      "category": "Branding",
+      "image": "https://images.pexels.com/photos/3756879/pexels-photo-3756879.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "description": "A complete brand identity for a logistics startup \u2014 logo, guidelines, and digital collateral.",
+      "technologies": [
+        "Figma",
+        "Illustrator",
+        "After Effects"
+      ],
+      "duration": "4 weeks",
+      "budget": "$5,500",
+      "review": {
+        "text": "They captured our vision perfectly. Investors loved the new identity.",
+        "author": "Diego Alvarez",
+        "role": "Founder, Atlas",
+        "rating": 5
+      },
+      "liveUrl": "#",
+      "githubUrl": "#"
+    },
+    {
+      "id": "vertex-saas",
+      "title": "Vertex SaaS Console",
+      "category": "Website",
+      "image": "https://images.pexels.com/photos/7988079/pexels-photo-7988079.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "description": "A multi-tenant SaaS console with billing, team management, and a developer API portal.",
+      "technologies": [
+        "Next.js",
+        "NestJS",
+        "PostgreSQL",
+        "Redis",
+        "Stripe"
+      ],
+      "duration": "16 weeks",
+      "budget": "$32,000",
+      "review": {
+        "text": "Enterprise-grade quality. We launched on time and on budget.",
+        "author": "Priya Nair",
+        "role": "CTO, Vertex",
+        "rating": 5
+      },
+      "liveUrl": "#",
+      "githubUrl": "#"
+    },
+    {
+      "id": "aura-graphics",
+      "title": "Aura Campaign Graphics",
+      "category": "Graphics",
+      "image": "https://images.pexels.com/photos/3781338/pexels-photo-3781338.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "description": "A full social media graphics system for a product launch across 12 channels.",
+      "technologies": [
+        "Photoshop",
+        "Illustrator",
+        "Figma"
+      ],
+      "duration": "3 weeks",
+      "budget": "$3,200",
+      "review": {
+        "text": "Stunning creatives that made our launch feel premium.",
+        "author": "Yuki Tanaka",
+        "role": "Marketing Director, Aura",
+        "rating": 5
+      },
+      "liveUrl": "#",
+      "githubUrl": "#"
+    },
+    {
+      "id": "cogni-chatbot",
+      "title": "Cogni Sales Bot",
+      "category": "AI",
+      "image": "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "description": "An AI sales assistant that qualifies leads and books meetings 24/7.",
+      "technologies": [
+        "Python",
+        "Claude",
+        "Twilio",
+        "React"
+      ],
+      "duration": "5 weeks",
+      "budget": "$7,800",
+      "review": {
+        "text": "Our pipeline grew 3x with zero extra headcount.",
+        "author": "Olivia Brown",
+        "role": "VP Sales, Cogni",
+        "rating": 5
+      },
+      "liveUrl": "#",
+      "githubUrl": "#"
+    },
+    {
+      "id": "drift-mobile",
+      "title": "Drift Travel App",
+      "category": "App",
+      "image": "https://images.pexels.com/photos/1058959/pexels-photo-1058959.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "description": "A travel planning app with AI itineraries, offline maps, and booking.",
+      "technologies": [
+        "React Native",
+        "Node.js",
+        "MongoDB",
+        "OpenAI"
+      ],
+      "duration": "12 weeks",
+      "budget": "$21,000",
+      "review": {
+        "text": "Beautiful and functional. Our retention is industry-leading.",
+        "author": "Hiroshi Sato",
+        "role": "CEO, Drift",
+        "rating": 5
+      },
+      "liveUrl": "#",
+      "githubUrl": "#"
+    }
+  ]
+}

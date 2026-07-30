@@ -1,0 +1,136 @@
+{
+  "items": [
+    {
+      "name": "React",
+      "group": "Frontend"
+    },
+    {
+      "name": "Next.js",
+      "group": "Frontend"
+    },
+    {
+      "name": "Vue",
+      "group": "Frontend"
+    },
+    {
+      "name": "Angular",
+      "group": "Frontend"
+    },
+    {
+      "name": "Node.js",
+      "group": "Backend"
+    },
+    {
+      "name": "Express",
+      "group": "Backend"
+    },
+    {
+      "name": "NestJS",
+      "group": "Backend"
+    },
+    {
+      "name": "Python",
+      "group": "Backend"
+    },
+    {
+      "name": "FastAPI",
+      "group": "Backend"
+    },
+    {
+      "name": "Django",
+      "group": "Backend"
+    },
+    {
+      "name": "Laravel",
+      "group": "Backend"
+    },
+    {
+      "name": "PHP",
+      "group": "Backend"
+    },
+    {
+      "name": "Java",
+      "group": "Backend"
+    },
+    {
+      "name": "Spring Boot",
+      "group": "Backend"
+    },
+    {
+      "name": "Flutter",
+      "group": "Mobile"
+    },
+    {
+      "name": "React Native",
+      "group": "Mobile"
+    },
+    {
+      "name": "Kotlin",
+      "group": "Mobile"
+    },
+    {
+      "name": "Swift",
+      "group": "Mobile"
+    },
+    {
+      "name": "MongoDB",
+      "group": "Database"
+    },
+    {
+      "name": "PostgreSQL",
+      "group": "Database"
+    },
+    {
+      "name": "MySQL",
+      "group": "Database"
+    },
+    {
+      "name": "Redis",
+      "group": "Database"
+    },
+    {
+      "name": "Firebase",
+      "group": "Database"
+    },
+    {
+      "name": "AWS",
+      "group": "Cloud"
+    },
+    {
+      "name": "Azure",
+      "group": "Cloud"
+    },
+    {
+      "name": "Google Cloud",
+      "group": "Cloud"
+    },
+    {
+      "name": "Docker",
+      "group": "DevOps"
+    },
+    {
+      "name": "Kubernetes",
+      "group": "DevOps"
+    },
+    {
+      "name": "OpenAI",
+      "group": "AI"
+    },
+    {
+      "name": "Claude",
+      "group": "AI"
+    },
+    {
+      "name": "Gemini",
+      "group": "AI"
+    },
+    {
+      "name": "TensorFlow",
+      "group": "AI"
+    },
+    {
+      "name": "PyTorch",
+      "group": "AI"
+    }
+  ]
+}

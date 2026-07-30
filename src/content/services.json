@@ -1,0 +1,274 @@
+{
+  "items": [
+    {
+      "id": "website",
+      "title": "Website Development",
+      "icon": "Globe",
+      "blurb": "Lightning-fast, SEO-ready websites that convert visitors into customers.",
+      "description": "We build blazing-fast, accessible, and SEO-optimized websites using modern frameworks \u2014 engineered for performance and scale.",
+      "features": [
+        "Next.js / React",
+        "SSR & SSG",
+        "Core Web Vitals 95+",
+        "Schema.org SEO",
+        "PWA ready"
+      ],
+      "startingPrice": 499
+    },
+    {
+      "id": "ecommerce",
+      "title": "E-Commerce Development",
+      "icon": "ShoppingCart",
+      "blurb": "High-converting online stores with secure checkout and inventory.",
+      "description": "Full-featured e-commerce platforms with cart, payments, inventory, and analytics \u2014 built to sell.",
+      "features": [
+        "Stripe / Razorpay",
+        "Inventory & orders",
+        "Coupons & GST",
+        "Multi-currency",
+        "Admin dashboard"
+      ],
+      "startingPrice": 999
+    },
+    {
+      "id": "ai",
+      "title": "AI Development",
+      "icon": "BrainCircuit",
+      "blurb": "Custom AI agents, chatbots, and automation powered by LLMs.",
+      "description": "We design and deploy AI solutions \u2014 from RAG chatbots to workflow automation \u2014 using OpenAI, Claude, and open-source models.",
+      "features": [
+        "LLM integration",
+        "RAG pipelines",
+        "AI chatbots",
+        "Workflow automation",
+        "Custom models"
+      ],
+      "startingPrice": 1499
+    },
+    {
+      "id": "saas",
+      "title": "SaaS Development",
+      "icon": "Server",
+      "blurb": "Multi-tenant SaaS platforms with subscriptions and billing.",
+      "description": "End-to-end SaaS products with auth, subscriptions, team management, and scalable architecture.",
+      "features": [
+        "Multi-tenant",
+        "Subscriptions",
+        "Team roles",
+        "API platform",
+        "Cloud-native"
+      ],
+      "startingPrice": 2999
+    },
+    {
+      "id": "mobile",
+      "title": "Mobile Apps",
+      "icon": "Smartphone",
+      "blurb": "Cross-platform iOS & Android apps with native performance.",
+      "description": "Beautiful, performant mobile apps built with Flutter and React Native \u2014 one codebase, every platform.",
+      "features": [
+        "iOS & Android",
+        "Flutter / RN",
+        "Push notifications",
+        "Offline mode",
+        "App store launch"
+      ],
+      "startingPrice": 1999
+    },
+    {
+      "id": "uiux",
+      "title": "UI/UX Design",
+      "icon": "Palette",
+      "blurb": "Research-driven design systems that delight users.",
+      "description": "We craft intuitive interfaces and design systems backed by user research and usability testing.",
+      "features": [
+        "Design systems",
+        "Prototyping",
+        "User research",
+        "Accessibility",
+        "Figma handoff"
+      ],
+      "startingPrice": 399
+    },
+    {
+      "id": "graphic",
+      "title": "Graphic Design",
+      "icon": "PenTool",
+      "blurb": "Visual assets that make your brand unforgettable.",
+      "description": "From social media to print, we create striking visuals that communicate and convert.",
+      "features": [
+        "Social media kits",
+        "Print design",
+        "Infographics",
+        "Ad creatives",
+        "Brand collateral"
+      ],
+      "startingPrice": 199
+    },
+    {
+      "id": "logo",
+      "title": "Logo Design",
+      "icon": "Sparkles",
+      "blurb": "Distinctive logos crafted to stand the test of time.",
+      "description": "Memorable, scalable logo identities with full brand guidelines and variations.",
+      "features": [
+        "3 concepts",
+        "Unlimited revisions",
+        "Source files",
+        "Brand guidelines",
+        "Color variants"
+      ],
+      "startingPrice": 149
+    },
+    {
+      "id": "branding",
+      "title": "Branding",
+      "icon": "Sparkles",
+      "blurb": "Complete brand identities that tell your story.",
+      "description": "Strategy-led brand identity systems \u2014 voice, visuals, and values that resonate.",
+      "features": [
+        "Brand strategy",
+        "Visual identity",
+        "Brand guidelines",
+        "Messaging",
+        "Asset library"
+      ],
+      "startingPrice": 799
+    },
+    {
+      "id": "erp",
+      "title": "ERP Solutions",
+      "icon": "LayoutDashboard",
+      "blurb": "Unified ERP systems to run your entire operation.",
+      "description": "Custom ERP platforms integrating finance, HR, inventory, and operations in one place.",
+      "features": [
+        "Finance & HR",
+        "Inventory",
+        "Procurement",
+        "Reporting",
+        "Role-based access"
+      ],
+      "startingPrice": 4999
+    },
+    {
+      "id": "crm",
+      "title": "CRM Solutions",
+      "icon": "Users",
+      "blurb": "Manage leads, customers, and sales in one smart CRM.",
+      "description": "Sales-focused CRM platforms with pipelines, automation, and analytics.",
+      "features": [
+        "Lead pipeline",
+        "Automation",
+        "Email campaigns",
+        "Analytics",
+        "Integrations"
+      ],
+      "startingPrice": 1999
+    },
+    {
+      "id": "portfolio",
+      "title": "Portfolio Websites",
+      "icon": "Briefcase",
+      "blurb": "Showcase your work with a stunning personal portfolio.",
+      "description": "Elegant portfolio sites that highlight your projects and win clients.",
+      "features": [
+        "Project showcase",
+        "Case studies",
+        "Contact form",
+        "CMS",
+        "SEO optimized"
+      ],
+      "startingPrice": 299
+    },
+    {
+      "id": "landing",
+      "title": "Landing Pages",
+      "icon": "Rocket",
+      "blurb": "High-converting landing pages for campaigns and launches.",
+      "description": "Single-page landing experiences engineered to convert traffic into leads.",
+      "features": [
+        "A/B testing",
+        "Lead capture",
+        "Analytics",
+        "Fast load",
+        "Responsive"
+      ],
+      "startingPrice": 199
+    },
+    {
+      "id": "business",
+      "title": "Business Websites",
+      "icon": "Building2",
+      "blurb": "Professional websites that build trust and credibility.",
+      "description": "Corporate websites that communicate your value and generate qualified leads.",
+      "features": [
+        "Service pages",
+        "Blog / CMS",
+        "Contact & quotes",
+        "SEO",
+        "Analytics"
+      ],
+      "startingPrice": 599
+    },
+    {
+      "id": "custom",
+      "title": "Custom Software",
+      "icon": "Code2",
+      "blurb": "Bespoke software tailored to your exact workflow.",
+      "description": "Custom-built software solutions designed around your business processes.",
+      "features": [
+        "Tailored architecture",
+        "APIs & integrations",
+        "Scalable",
+        "Cloud deploy",
+        "Support"
+      ],
+      "startingPrice": 3999
+    },
+    {
+      "id": "automation",
+      "title": "AI Automation",
+      "icon": "Workflow",
+      "blurb": "Automate repetitive tasks with intelligent AI workflows.",
+      "description": "Replace manual work with AI-driven automation across your tools and processes.",
+      "features": [
+        "Workflow design",
+        "API orchestration",
+        "AI agents",
+        "Monitoring",
+        "Integrations"
+      ],
+      "startingPrice": 1299
+    },
+    {
+      "id": "backend",
+      "title": "Backend Development",
+      "icon": "Server",
+      "blurb": "Scalable server-side solutions for complex business logic.",
+      "description": "Robust backend systems with APIs, databases, and cloud infrastructure built for scale and reliability.",
+      "features": [
+        "REST/GraphQL APIs",
+        "Microservices",
+        "Database design",
+        "Cloud deployment",
+        "Security hardening"
+      ],
+      "startingPrice": 1999
+    },
+    {
+      "id": "admin",
+      "title": "Admin Management",
+      "icon": "LayoutDashboard",
+      "blurb": "Powerful admin dashboards to manage your business operations.",
+      "description": "Custom admin panels with user management, analytics, content management, and real-time monitoring.",
+      "features": [
+        "Role-based access",
+        "Real-time analytics",
+        "User management",
+        "Content management",
+        "Audit logs"
+      ],
+      "startingPrice": 2499
+    }
+  ]
+}

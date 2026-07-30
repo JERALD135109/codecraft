@@ -1,0 +1,180 @@
+{
+  "items": [
+    {
+      "id": "sp-smart-attendance",
+      "title": "Smart Attendance System",
+      "student": "Sample Student",
+      "college": "Engineering College (Tier-1)",
+      "category": "AI",
+      "image": "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "description": "A face-recognition based attendance system using computer vision that automates classroom attendance with 98% accuracy.",
+      "technologies": [
+        "Python",
+        "OpenCV",
+        "TensorFlow",
+        "Flask",
+        "React"
+      ],
+      "duration": "8 weeks",
+      "mentor": "CodeCraft Studio",
+      "githubUrl": "#",
+      "liveUrl": "#",
+      "award": "Best AI Project 2025"
+    },
+    {
+      "id": "sp-study-buddy",
+      "title": "StudyBuddy \u2014 AI Tutor",
+      "student": "Sample Student",
+      "college": "Engineering College (Tier-1)",
+      "category": "AI",
+      "image": "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "description": "An AI-powered tutoring app that generates personalized study plans and answers doubts using RAG over course materials.",
+      "technologies": [
+        "Next.js",
+        "OpenAI",
+        "Pinecone",
+        "Node.js"
+      ],
+      "duration": "10 weeks",
+      "mentor": "CodeCraft Studio",
+      "githubUrl": "#",
+      "liveUrl": "#",
+      "award": "Innovation Award"
+    },
+    {
+      "id": "sp-campus-connect",
+      "title": "CampusConnect",
+      "student": "Sample Student",
+      "college": "Engineering College (Tier-2)",
+      "category": "Web",
+      "image": "https://images.pexels.com/photos/207692/pexels-photo-207692.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "description": "A campus social platform connecting students for events, clubs, study groups, and roommate matching.",
+      "technologies": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Socket.IO"
+      ],
+      "duration": "12 weeks",
+      "mentor": "CodeCraft Studio",
+      "githubUrl": "#",
+      "liveUrl": "#"
+    },
+    {
+      "id": "sp-medtrack",
+      "title": "MedTrack \u2014 Pill Reminder",
+      "student": "Sample Student",
+      "college": "Engineering College (Tier-2)",
+      "category": "App",
+      "image": "https://images.pexels.com/photos/4057902/pexels-photo-4057902.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "description": "A cross-platform mobile app that reminds patients to take medication and tracks adherence with family notifications.",
+      "technologies": [
+        "Flutter",
+        "Firebase",
+        "Dart"
+      ],
+      "duration": "6 weeks",
+      "mentor": "CodeCraft Studio",
+      "githubUrl": "#",
+      "liveUrl": "#",
+      "award": "HealthTech Winner"
+    },
+    {
+      "id": "sp-blockchain-vote",
+      "title": "BlockVote \u2014 E-Voting",
+      "student": "Sample Student",
+      "college": "Engineering College (Tier-1)",
+      "category": "Backend",
+      "image": "https://images.pexels.com/photos/7781087/pexels-photo-7781087.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "description": "A decentralized voting platform built on Ethereum ensuring transparent, tamper-proof student body elections.",
+      "technologies": [
+        "Solidity",
+        "Web3.js",
+        "React",
+        "Hardhat"
+      ],
+      "duration": "14 weeks",
+      "mentor": "CodeCraft Studio",
+      "githubUrl": "#",
+      "liveUrl": "#"
+    },
+    {
+      "id": "sp-fintrack",
+      "title": "FinTrack \u2014 Student Budget",
+      "student": "Sample Student",
+      "college": "Engineering College (Tier-2)",
+      "category": "SaaS",
+      "image": "https://images.pexels.com/photos/7681091/pexels-photo-7681091.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "description": "A SaaS budgeting tool for students with expense tracking, split bills, and AI spending insights.",
+      "technologies": [
+        "Next.js",
+        "PostgreSQL",
+        "Prisma",
+        "Stripe"
+      ],
+      "duration": "9 weeks",
+      "mentor": "CodeCraft Studio",
+      "githubUrl": "#",
+      "liveUrl": "#",
+      "award": "Best SaaS Project"
+    },
+    {
+      "id": "sp-eco-cart",
+      "title": "EcoCart \u2014 Sustainable Shopping",
+      "student": "Sample Student",
+      "college": "Engineering College (Tier-1)",
+      "category": "Web",
+      "image": "https://images.pexels.com/photos/5632400/pexels-photo-5632400.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "description": "An e-commerce platform that scores products by carbon footprint and recommends greener alternatives.",
+      "technologies": [
+        "Vue",
+        "Express",
+        "MongoDB",
+        "Tailwind"
+      ],
+      "duration": "11 weeks",
+      "mentor": "CodeCraft Studio",
+      "githubUrl": "#",
+      "liveUrl": "#"
+    },
+    {
+      "id": "sp-sign-lang",
+      "title": "SignSpeak \u2014 Sign Language Translator",
+      "student": "Sample Student",
+      "college": "Engineering College (Tier-2)",
+      "category": "AI",
+      "image": "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "description": "Real-time sign language to text translation using computer vision, enabling accessible communication.",
+      "technologies": [
+        "Python",
+        "MediaPipe",
+        "PyTorch",
+        "FastAPI"
+      ],
+      "duration": "13 weeks",
+      "mentor": "CodeCraft Studio",
+      "githubUrl": "#",
+      "liveUrl": "#",
+      "award": "Social Impact Award"
+    },
+    {
+      "id": "sp-hostel-mgmt",
+      "title": "Hostel Management System",
+      "student": "Sample Student",
+      "college": "Engineering College (Tier-2)",
+      "category": "Backend",
+      "image": "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "description": "A complete hostel management platform for room allocation, fee tracking, mess management, and complaints.",
+      "technologies": [
+        "Django",
+        "PostgreSQL",
+        "React",
+        "Redis"
+      ],
+      "duration": "10 weeks",
+      "mentor": "CodeCraft Studio",
+      "githubUrl": "#",
+      "liveUrl": "#"
+    }
+  ]
+}

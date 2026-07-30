@@ -1,0 +1,179 @@
+{
+  "items": [
+    {
+      "id": "restaurant",
+      "name": "Restaurant",
+      "category": "Food",
+      "image": "https://images.pexels.com/photos/67468/pexels-photo-67468.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Menu, reservations, and online ordering."
+    },
+    {
+      "id": "hospital",
+      "name": "Hospital",
+      "category": "Healthcare",
+      "image": "https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Departments, appointments, patient portal."
+    },
+    {
+      "id": "school",
+      "name": "School",
+      "category": "Education",
+      "image": "https://images.pexels.com/photos/8617715/pexels-photo-8617715.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Admissions, faculty, events, and results."
+    },
+    {
+      "id": "college",
+      "name": "College",
+      "category": "Education",
+      "image": "https://images.pexels.com/photos/207692/pexels-photo-207692.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Courses, admissions, campus life."
+    },
+    {
+      "id": "construction",
+      "name": "Construction",
+      "category": "Industry",
+      "image": "https://images.pexels.com/photos/159306/construction-site-build-construction-work-159306.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Projects, services, and quote requests."
+    },
+    {
+      "id": "hotel",
+      "name": "Hotel",
+      "category": "Hospitality",
+      "image": "https://images.pexels.com/photos/5957161/pexels-photo-5957161.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Rooms, booking, and gallery."
+    },
+    {
+      "id": "gym",
+      "name": "Gym",
+      "category": "Fitness",
+      "image": "https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Plans, trainers, and memberships."
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness",
+      "category": "Fitness",
+      "image": "https://images.pexels.com/photos/3768916/pexels-photo-3768916.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Classes, schedules, and progress tracking."
+    },
+    {
+      "id": "portfolio",
+      "name": "Portfolio",
+      "category": "Personal",
+      "image": "https://images.pexels.com/photos/3781338/pexels-photo-3781338.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Showcase work, case studies, and contact."
+    },
+    {
+      "id": "photography",
+      "name": "Photography",
+      "category": "Creative",
+      "image": "https://images.pexels.com/photos/1051838/pexels-photo-1051838.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Galleries, packages, and bookings."
+    },
+    {
+      "id": "lawfirm",
+      "name": "Law Firm",
+      "category": "Professional",
+      "image": "https://images.pexels.com/photos/5668772/pexels-photo-5668772.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Practice areas, attorneys, and consultations."
+    },
+    {
+      "id": "interior",
+      "name": "Interior Design",
+      "category": "Creative",
+      "image": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Portfolio, services, and project inquiry."
+    },
+    {
+      "id": "realestate",
+      "name": "Real Estate",
+      "category": "Property",
+      "image": "https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Listings, agents, and mortgage calc."
+    },
+    {
+      "id": "carshowroom",
+      "name": "Car Showroom",
+      "category": "Automotive",
+      "image": "https://images.pexels.com/photos/116675/pexels-photo-116675.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Inventory, finance, and test drives."
+    },
+    {
+      "id": "travel",
+      "name": "Travel Agency",
+      "category": "Travel",
+      "image": "https://images.pexels.com/photos/3601425/pexels-photo-3601425.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Packages, itineraries, and bookings."
+    },
+    {
+      "id": "ecommerce",
+      "name": "E-Commerce",
+      "category": "Retail",
+      "image": "https://images.pexels.com/photos/5632400/pexels-photo-5632400.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Products, cart, checkout, and inventory."
+    },
+    {
+      "id": "medicalshop",
+      "name": "Medical Shop",
+      "category": "Healthcare",
+      "image": "https://images.pexels.com/photos/4059727/pexels-photo-4059727.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Catalog, prescriptions, and delivery."
+    },
+    {
+      "id": "salon",
+      "name": "Salon",
+      "category": "Beauty",
+      "image": "https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Services, stylists, and appointments."
+    },
+    {
+      "id": "clinic",
+      "name": "Clinic",
+      "category": "Healthcare",
+      "image": "https://images.pexels.com/photos/4173251/pexels-photo-4173251.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Doctors, appointments, and records."
+    },
+    {
+      "id": "ngo",
+      "name": "NGO",
+      "category": "Nonprofit",
+      "image": "https://images.pexels.com/photos/6646917/pexels-photo-6646917.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Causes, donations, and volunteers."
+    },
+    {
+      "id": "startup",
+      "name": "Startup",
+      "category": "Business",
+      "image": "https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Pitch, features, and waitlist."
+    },
+    {
+      "id": "aisaas",
+      "name": "AI SaaS",
+      "category": "SaaS",
+      "image": "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Pricing, docs, and onboarding."
+    },
+    {
+      "id": "dashboard",
+      "name": "Dashboard",
+      "category": "SaaS",
+      "image": "https://images.pexels.com/photos/7681091/pexels-photo-7681091.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Analytics, charts, and reports."
+    },
+    {
+      "id": "adminpanel",
+      "name": "Admin Panel",
+      "category": "SaaS",
+      "image": "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Users, roles, and settings."
+    },
+    {
+      "id": "landingpage",
+      "name": "Landing Page",
+      "category": "Marketing",
+      "image": "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "description": "Hero, features, and CTA."
+    }
+  ]
+}

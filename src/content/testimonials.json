@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "t1",
+      "name": "Aarav Mehta",
+      "role": "CEO",
+      "company": "Nova Fintech",
+      "text": "CodeCraft Studio transformed our vision into a platform that feels years ahead of competitors. The attention to detail is unmatched.",
+      "rating": 5,
+      "avatar": "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=120",
+      "source": "Clutch"
+    },
+    {
+      "id": "t2",
+      "name": "Sofia Rossi",
+      "role": "Head of Support",
+      "company": "Lumen AI",
+      "text": "Their AI assistant cut our support load by 60%. The team understood our problem better than we did.",
+      "rating": 5,
+      "avatar": "https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=120",
+      "source": "Google"
+    },
+    {
+      "id": "t3",
+      "name": "Emma Chen",
+      "role": "Founder",
+      "company": "Bloom Store",
+      "text": "Our store looks like a million dollars and loads instantly. Sales doubled in three months.",
+      "rating": 5,
+      "avatar": "https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=120",
+      "source": "Trustpilot"
+    },
+    {
+      "id": "t4",
+      "name": "Marcus Lee",
+      "role": "Product Lead",
+      "company": "Pulse Fitness",
+      "text": "A 4.9 App Store rating in the first month. The app is fast, beautiful, and our users adore it.",
+      "rating": 5,
+      "avatar": "https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg?auto=compress&cs=tinysrgb&w=120",
+      "source": "Clutch"
+    },
+    {
+      "id": "t5",
+      "name": "Priya Nair",
+      "role": "CTO",
+      "company": "Vertex SaaS",
+      "text": "Enterprise-grade quality delivered on time and on budget. I would hire them again in a heartbeat.",
+      "rating": 5,
+      "avatar": "https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=120",
+      "source": "Google"
+    },
+    {
+      "id": "t6",
+      "name": "Diego Alvarez",
+      "role": "Founder",
+      "company": "Atlas Logistics",
+      "text": "They captured our brand soul perfectly. Investors immediately commented on the new identity.",
+      "rating": 5,
+      "avatar": "https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=120",
+      "source": "Direct"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "websiteTypes": [
+    { "label": "Landing Page", "price": 15000 },
+    { "label": "Business Website", "price": 35000 },
+    { "label": "E-Commerce Store", "price": 75000 },
+    { "label": "Portfolio", "price": 20000 },
+    { "label": "SaaS Platform", "price": 150000 },
+    { "label": "Custom Web App", "price": 120000 }
+  ],
+  "pageOptions": [
+    { "label": "1–3 pages", "price": 0 },
+    { "label": "4–8 pages", "price": 8000 },
+    { "label": "9–15 pages", "price": 18000 },
+    { "label": "15+ pages", "price": 35000 }
+  ],
+  "featureOptions": [
+    { "label": "CMS Integration", "price": 12000 },
+    { "label": "E-Commerce / Payments", "price": 20000 },
+    { "label": "User Authentication", "price": 10000 },
+    { "label": "AI Chatbot", "price": 25000 },
+    { "label": "Multi-language", "price": 8000 },
+    { "label": "Admin Dashboard", "price": 18000 },
+    { "label": "API Integration", "price": 12000 },
+    { "label": "Booking System", "price": 10000 }
+  ],
+  "techOptions": [
+    { "label": "React / Next.js", "price": 0 },
+    { "label": "Vue / Nuxt", "price": 0 },
+    { "label": "Flutter Mobile", "price": 30000 },
+    { "label": "React Native", "price": 28000 },
+    { "label": "Python / FastAPI", "price": 15000 },
+    { "label": "Node / NestJS", "price": 12000 }
+  ],
+  "urgencyOptions": [
+    { "label": "Standard (4–6 weeks)", "multiplier": 1 },
+    { "label": "Express (2–3 weeks)", "multiplier": 1.35 },
+    { "label": "Rush (1 week)", "multiplier": 1.8 }
+  ],
+  "aiOptions": [
+    { "label": "AI Chatbot", "price": 25000 },
+    { "label": "AI Automation", "price": 35000 },
+    { "label": "RAG / Knowledge Base", "price": 30000 },
+    { "label": "Custom AI Model", "price": 60000 }
+  ],
+  "seoOptions": [
+    { "label": "Basic SEO", "price": 5000 },
+    { "label": "Advanced SEO", "price": 15000 },
+    { "label": "Schema.org + Sitemap", "price": 4000 }
+  ],
+  "maintenanceOptions": [
+    { "label": "3 months", "price": 6000 },
+    { "label": "6 months", "price": 12000 },
+    { "label": "12 months", "price": 22000 }
+  ],
+  "hostingOptions": [
+    { "label": "Shared Hosting", "price": 3000 },
+    { "label": "VPS / Cloud", "price": 8000 },
+    { "label": "Dedicated / Enterprise", "price": 20000 }
+  ],
+  "gstPercent": 18
+}

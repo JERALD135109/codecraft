@@ -1,0 +1,365 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# After deploy, set this to your live Netlify URL for the "Preview" links to work.
+site_url: https://your-site-name.netlify.app
+display_url: https://your-site-name.netlify.app
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+publish_mode: simple
+locale: "en"
+
+collections:
+  - name: "site"
+    label: "Site Settings"
+    files:
+      - name: "settings"
+        label: "Brand, Hero, About & Contact"
+        file: "src/content/site.json"
+        fields:
+          - label: "Brand"
+            name: "brand"
+            widget: object
+            fields:
+              - { label: "Name", name: "name", widget: string }
+              - { label: "Name Accent (2nd word)", name: "nameAccent", widget: string }
+              - { label: "Tagline", name: "tagline", widget: string }
+          - label: "Hero Section"
+            name: "hero"
+            widget: object
+            fields:
+              - { label: "Availability Badge", name: "badge", widget: string }
+              - { label: "Headline (start)", name: "headline", widget: string }
+              - { label: "Headline (accent word)", name: "headlineAccent", widget: string }
+              - { label: "Headline (end)", name: "headlineEnd", widget: string }
+              - { label: "Subtext", name: "subtext", widget: text }
+              - label: "Trust Badges"
+                name: "trustBadges"
+                widget: list
+                field: { label: "Badge", name: "badge", widget: string }
+          - label: "About Section"
+            name: "about"
+            widget: object
+            fields:
+              - { label: "Eyebrow Label", name: "eyebrow", widget: string }
+              - { label: "Heading", name: "heading", widget: string }
+              - { label: "Intro Paragraph", name: "intro", widget: text }
+              - { label: "Honesty Disclaimer", name: "disclaimer", widget: text }
+              - label: "Values"
+                name: "values"
+                widget: list
+                fields:
+                  - { label: "Title", name: "title", widget: string }
+                  - { label: "Text", name: "text", widget: text }
+              - label: "Milestones / Journey"
+                name: "milestones"
+                widget: list
+                fields:
+                  - { label: "Year", name: "year", widget: string }
+                  - { label: "Title", name: "title", widget: string }
+                  - { label: "Text", name: "text", widget: text }
+          - label: "Contact Info"
+            name: "contact"
+            widget: object
+            fields:
+              - { label: "Email", name: "email", widget: string }
+              - { label: "Phone", name: "phone", widget: string }
+              - { label: "WhatsApp Link (https://wa.me/91XXXXXXXXXX)", name: "whatsapp", widget: string }
+              - { label: "Location", name: "location", widget: string }
+              - { label: "Response Time Note", name: "responseTime", widget: string }
+              - { label: "Contact Form Delivery Email", name: "formEndpointEmail", widget: string }
+
+  - name: "quotation"
+    label: "Quotation Calculator"
+    files:
+      - name: "options"
+        label: "Pricing Options"
+        file: "src/content/quotationOptions.json"
+        fields:
+          - label: "Website Types"
+            name: "websiteTypes"
+            widget: list
+            fields:
+              - { label: "Label", name: "label", widget: string }
+              - { label: "Price (INR)", name: "price", widget: number }
+          - label: "Page Count Options"
+            name: "pageOptions"
+            widget: list
+            fields:
+              - { label: "Label", name: "label", widget: string }
+              - { label: "Price (INR)", name: "price", widget: number }
+          - label: "Feature Add-ons"
+            name: "featureOptions"
+            widget: list
+            fields:
+              - { label: "Label", name: "label", widget: string }
+              - { label: "Price (INR)", name: "price", widget: number }
+          - label: "Technology Options"
+            name: "techOptions"
+            widget: list
+            fields:
+              - { label: "Label", name: "label", widget: string }
+              - { label: "Price (INR)", name: "price", widget: number }
+          - label: "Urgency Options"
+            name: "urgencyOptions"
+            widget: list
+            fields:
+              - { label: "Label", name: "label", widget: string }
+              - { label: "Multiplier", name: "multiplier", widget: number, value_type: "float" }
+          - label: "AI Add-ons"
+            name: "aiOptions"
+            widget: list
+            fields:
+              - { label: "Label", name: "label", widget: string }
+              - { label: "Price (INR)", name: "price", widget: number }
+          - label: "SEO Add-ons"
+            name: "seoOptions"
+            widget: list
+            fields:
+              - { label: "Label", name: "label", widget: string }
+              - { label: "Price (INR)", name: "price", widget: number }
+          - label: "Maintenance Plans"
+            name: "maintenanceOptions"
+            widget: list
+            fields:
+              - { label: "Label", name: "label", widget: string }
+              - { label: "Price (INR)", name: "price", widget: number }
+          - label: "Hosting Options"
+            name: "hostingOptions"
+            widget: list
+            fields:
+              - { label: "Label", name: "label", widget: string }
+              - { label: "Price (INR)", name: "price", widget: number }
+          - { label: "GST Percent", name: "gstPercent", widget: number }
+
+  - name: "services"
+    label: "Services"
+    files:
+      - name: "list"
+        label: "Services List"
+        file: "src/content/services.json"
+        fields:
+          - label: "Services"
+            name: "items"
+            widget: list
+            summary: "{{title}}"
+            fields:
+              - { label: "ID (unique, no spaces)", name: "id", widget: string }
+              - { label: "Title", name: "title", widget: string }
+              - label: "Icon"
+                name: "icon"
+                widget: select
+                options: [Globe, ShoppingCart, BrainCircuit, Server, Smartphone, Palette, PenTool, Sparkles, LayoutDashboard, Users, Briefcase, Rocket, Building2, Code2, Workflow]
+              - { label: "Short Blurb", name: "blurb", widget: string }
+              - { label: "Description", name: "description", widget: text }
+              - { label: "Features", name: "features", widget: list, field: { label: "Feature", name: "feature", widget: string } }
+              - { label: "Starting Price (INR)", name: "startingPrice", widget: number }
+
+  - name: "pricing"
+    label: "Pricing Plans"
+    files:
+      - name: "list"
+        label: "Pricing Plans"
+        file: "src/content/pricing.json"
+        fields:
+          - label: "Plans"
+            name: "items"
+            widget: list
+            summary: "{{name}}"
+            fields:
+              - { label: "ID", name: "id", widget: string }
+              - { label: "Name", name: "name", widget: string }
+              - label: "Price"
+                name: "price"
+                widget: object
+                fields:
+                  - { label: "INR", name: "INR", widget: number }
+                  - { label: "USD", name: "USD", widget: number }
+                  - { label: "EUR", name: "EUR", widget: number }
+                  - { label: "GBP", name: "GBP", widget: number }
+              - { label: "Period", name: "period", widget: string }
+              - { label: "Tagline", name: "tagline", widget: string }
+              - { label: "Features", name: "features", widget: list, field: { label: "Feature", name: "feature", widget: string } }
+              - { label: "Delivery Time", name: "delivery", widget: string }
+              - { label: "Support", name: "support", widget: string }
+              - { label: "Revisions", name: "revisions", widget: string }
+              - { label: "Hosting", name: "hosting", widget: string }
+              - { label: "Domain", name: "domain", widget: string }
+              - { label: "SSL", name: "ssl", widget: string }
+              - { label: "Maintenance", name: "maintenance", widget: string }
+              - { label: "Mark as Popular", name: "popular", widget: boolean, required: false }
+
+  - name: "projects"
+    label: "Portfolio Projects"
+    files:
+      - name: "list"
+        label: "Projects"
+        file: "src/content/projects.json"
+        fields:
+          - label: "Projects"
+            name: "items"
+            widget: list
+            summary: "{{title}}"
+            fields:
+              - { label: "ID", name: "id", widget: string }
+              - { label: "Title", name: "title", widget: string }
+              - { label: "Category", name: "category", widget: select, options: [Website, App, AI, Branding, Graphics] }
+              - { label: "Image URL", name: "image", widget: string }
+              - { label: "Description", name: "description", widget: text }
+              - { label: "Technologies", name: "technologies", widget: list, field: { label: "Tech", name: "tech", widget: string } }
+              - { label: "Duration", name: "duration", widget: string }
+              - { label: "Budget", name: "budget", widget: string }
+              - label: "Review"
+                name: "review"
+                widget: object
+                fields:
+                  - { label: "Text", name: "text", widget: text }
+                  - { label: "Author", name: "author", widget: string }
+                  - { label: "Role", name: "role", widget: string }
+                  - { label: "Rating (1-5)", name: "rating", widget: number, min: 1, max: 5 }
+              - { label: "Live URL", name: "liveUrl", widget: string, required: false }
+              - { label: "GitHub URL", name: "githubUrl", widget: string, required: false }
+
+  - name: "studentProjects"
+    label: "Student Projects"
+    files:
+      - name: "list"
+        label: "Student Projects"
+        file: "src/content/studentProjects.json"
+        fields:
+          - label: "Student Projects"
+            name: "items"
+            widget: list
+            summary: "{{title}}"
+            fields:
+              - { label: "ID", name: "id", widget: string }
+              - { label: "Title", name: "title", widget: string }
+              - { label: "Student (use generic label unless a real, consented example)", name: "student", widget: string }
+              - { label: "College (use generic label unless real & consented)", name: "college", widget: string }
+              - { label: "Category", name: "category", widget: select, options: [Web, App, AI, SaaS, Backend] }
+              - { label: "Image URL", name: "image", widget: string }
+              - { label: "Description", name: "description", widget: text }
+              - { label: "Technologies", name: "technologies", widget: list, field: { label: "Tech", name: "tech", widget: string } }
+              - { label: "Duration", name: "duration", widget: string }
+              - { label: "Mentor", name: "mentor", widget: string }
+              - { label: "GitHub URL", name: "githubUrl", widget: string, required: false }
+              - { label: "Live URL", name: "liveUrl", widget: string, required: false }
+              - { label: "Award (optional)", name: "award", widget: string, required: false }
+
+  - name: "demos"
+    label: "Demo Templates"
+    files:
+      - name: "list"
+        label: "Demo Templates"
+        file: "src/content/demos.json"
+        fields:
+          - label: "Demos"
+            name: "items"
+            widget: list
+            summary: "{{name}}"
+            fields:
+              - { label: "ID", name: "id", widget: string }
+              - { label: "Name", name: "name", widget: string }
+              - { label: "Category", name: "category", widget: string }
+              - { label: "Image URL", name: "image", widget: string }
+              - { label: "Description", name: "description", widget: text }
+
+  - name: "testimonials"
+    label: "Testimonials"
+    files:
+      - name: "list"
+        label: "Testimonials"
+        file: "src/content/testimonials.json"
+        fields:
+          - label: "Testimonials (use only real, consented reviews once available)"
+            name: "items"
+            widget: list
+            summary: "{{name}}"
+            fields:
+              - { label: "ID", name: "id", widget: string }
+              - { label: "Name", name: "name", widget: string }
+              - { label: "Role", name: "role", widget: string }
+              - { label: "Company", name: "company", widget: string }
+              - { label: "Text", name: "text", widget: text }
+              - { label: "Rating (1-5)", name: "rating", widget: number, min: 1, max: 5 }
+              - { label: "Avatar URL", name: "avatar", widget: string }
+              - { label: "Source", name: "source", widget: select, options: [Google, Trustpilot, Clutch, Direct] }
+
+      - name: "faqs"
+        label: "FAQs"
+        file: "src/content/faqs.json"
+        fields:
+          - label: "FAQs"
+            name: "items"
+            widget: list
+            summary: "{{q}}"
+            fields:
+              - { label: "Question", name: "q", widget: string }
+              - { label: "Answer", name: "a", widget: text }
+
+  - name: "blog"
+    label: "Blog Posts"
+    files:
+      - name: "list"
+        label: "Blog Posts"
+        file: "src/content/blog.json"
+        fields:
+          - label: "Posts"
+            name: "items"
+            widget: list
+            summary: "{{title}}"
+            fields:
+              - { label: "ID", name: "id", widget: string }
+              - { label: "Title", name: "title", widget: string }
+              - { label: "Excerpt", name: "excerpt", widget: text }
+              - { label: "Category", name: "category", widget: string }
+              - { label: "Author", name: "author", widget: string }
+              - { label: "Author Role", name: "authorRole", widget: string }
+              - { label: "Date", name: "date", widget: string }
+              - { label: "Reading Time", name: "readingTime", widget: string }
+              - { label: "Image URL", name: "image", widget: string }
+
+  - name: "misc"
+    label: "Technologies & Stats"
+    files:
+      - name: "technologies"
+        label: "Technologies"
+        file: "src/content/technologies.json"
+        fields:
+          - label: "Technologies"
+            name: "items"
+            widget: list
+            summary: "{{name}}"
+            fields:
+              - { label: "Name", name: "name", widget: string }
+              - { label: "Group", name: "group", widget: string }
+
+      - name: "stats"
+        label: "Stats Counters"
+        file: "src/content/stats.json"
+        fields:
+          - label: "Stats"
+            name: "items"
+            widget: list
+            summary: "{{label}}"
+            fields:
+              - { label: "Label", name: "label", widget: string }
+              - { label: "Value", name: "value", widget: number }
+              - { label: "Suffix", name: "suffix", widget: string, required: false }
+
+      - name: "currencies"
+        label: "Currencies"
+        file: "src/content/currencies.json"
+        fields:
+          - label: "Currencies"
+            name: "items"
+            widget: list
+            summary: "{{code}}"
+            fields:
+              - { label: "Code", name: "code", widget: string }
+              - { label: "Symbol", name: "symbol", widget: string }
+              - { label: "Rate (per 1 INR)", name: "rate", widget: number, value_type: "float" }
+              - { label: "Name", name: "name", widget: string }

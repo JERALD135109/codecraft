@@ -1,0 +1,38 @@
+{
+  "brand": {
+    "name": "CodeCraft",
+    "nameAccent": "Studio",
+    "tagline": "Crafting Digital Excellence"
+  },
+  "hero": {
+    "badge": "Available for new projects",
+    "headline": "We Build",
+    "headlineAccent": "Powerful",
+    "headlineEnd": "Digital Experiences",
+    "subtext": "We design and develop premium websites, apps, AI products, and brand identities for startups and businesses.",
+    "trustBadges": ["500+ Launches", "Fast Delivery", "Modern Tech Stack"]
+  },
+  "about": {
+    "eyebrow": "About Us",
+    "heading": "Crafting digital excellence",
+    "intro": "I'm a full-stack developer and final-year CS engineering student building CodeCraft Studio as an early-stage freelance practice, focused on shipping clean, modern web and AI products.",
+    "disclaimer": "CodeCraft Studio is an early-stage independent freelance practice. Project examples below are concept/demo builds unless marked as a real client delivery.",
+    "values": [
+      { "title": "Our Mission", "text": "Empower businesses with digital products that drive real growth." },
+      { "title": "Our Vision", "text": "Become a trusted digital partner for ambitious founders and teams." },
+      { "title": "Our Values", "text": "Craftsmanship, transparency, and relentless attention to detail." }
+    ],
+    "milestones": [
+      { "year": "2025", "title": "Founded", "text": "Started CodeCraft Studio as an independent full-stack & AI development practice." },
+      { "year": "2026", "title": "Portfolio Launch", "text": "Built out core service offerings, live quotation tool, and first project showcase." }
+    ]
+  },
+  "contact": {
+    "email": "jeraldchan575@gmail.com",
+    "phone": "+91 6383926659",
+    "whatsapp": "https://wa.me/6383926659",
+    "location": "Chennai, Tamil Nadu, India",
+    "responseTime": "We reply within 24 hours.",
+    "formEndpointEmail": "jeraldchan575@gmail.com"
+  }
+}

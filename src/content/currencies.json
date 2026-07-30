@@ -1,0 +1,106 @@
+{
+  "items": [
+    {
+      "code": "INR",
+      "symbol": "\u20b9",
+      "rate": 1,
+      "name": "Indian Rupee"
+    },
+    {
+      "code": "USD",
+      "symbol": "$",
+      "rate": 0.012,
+      "name": "US Dollar"
+    },
+    {
+      "code": "EUR",
+      "symbol": "\u20ac",
+      "rate": 0.011,
+      "name": "Euro"
+    },
+    {
+      "code": "GBP",
+      "symbol": "\u00a3",
+      "rate": 0.0095,
+      "name": "British Pound"
+    },
+    {
+      "code": "AED",
+      "symbol": "\u062f.\u0625",
+      "rate": 0.044,
+      "name": "UAE Dirham"
+    },
+    {
+      "code": "SAR",
+      "symbol": "\ufdfc",
+      "rate": 0.045,
+      "name": "Saudi Riyal"
+    },
+    {
+      "code": "AUD",
+      "symbol": "A$",
+      "rate": 0.018,
+      "name": "Australian Dollar"
+    },
+    {
+      "code": "CAD",
+      "symbol": "C$",
+      "rate": 0.016,
+      "name": "Canadian Dollar"
+    },
+    {
+      "code": "SGD",
+      "symbol": "S$",
+      "rate": 0.016,
+      "name": "Singapore Dollar"
+    },
+    {
+      "code": "JPY",
+      "symbol": "\u00a5",
+      "rate": 1.78,
+      "name": "Japanese Yen"
+    },
+    {
+      "code": "MYR",
+      "symbol": "RM",
+      "rate": 0.053,
+      "name": "Malaysian Ringgit"
+    },
+    {
+      "code": "CHF",
+      "symbol": "CHF",
+      "rate": 0.011,
+      "name": "Swiss Franc"
+    },
+    {
+      "code": "CNY",
+      "symbol": "\u00a5",
+      "rate": 0.086,
+      "name": "Chinese Yuan"
+    },
+    {
+      "code": "ZAR",
+      "symbol": "R",
+      "rate": 0.22,
+      "name": "South African Rand"
+    },
+    {
+      "code": "NPR",
+      "symbol": "\u0930\u0942",
+      "rate": 1.6,
+      "name": "Nepalese Rupee"
+    },
+    {
+      "code": "LKR",
+      "symbol": "Rs",
+      "rate": 3.6,
+      "name": "Sri Lankan Rupee"
+    },
+    {
+      "code": "PKR",
+      "symbol": "\u20a8",
+      "rate": 3.35,
+      "name": "Pakistani Rupee"
+    }
+  ]
+}

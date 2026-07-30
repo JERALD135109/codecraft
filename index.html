@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#00C853" />
+    <title>CodeCraft Studio — Crafting Digital Excellence</title>
+    <meta
+      name="description"
+      content="CodeCraft Studio builds powerful digital experiences — websites, apps, AI, branding & marketing. We craft premium, lightning-fast products for startups and enterprises worldwide."
+    />
+    <meta name="keywords" content="web development, AI development, SaaS, mobile apps, UI UX design, branding, ERP, CRM, CodeCraft Studio" />
+    <meta name="author" content="CodeCraft Studio" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="CodeCraft Studio — Crafting Digital Excellence" />
+    <meta property="og:description" content="Websites • Apps • AI • Branding • Marketing" />
+    <meta property="og:site_name" content="CodeCraft Studio" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="CodeCraft Studio — Crafting Digital Excellence" />
+    <meta name="twitter:description" content="Websites • Apps • AI • Branding • Marketing" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "CodeCraft Studio",
+        "description": "Crafting Digital Excellence — websites, apps, AI, branding & marketing.",
+        "url": "https://codecraftstudio.com",
+        "logo": "https://codecraftstudio.com/favicon.svg",
+        "sameAs": [
+          "https://www.linkedin.com",
+          "https://twitter.com",
+          "https://github.com",
+          "https://www.instagram.com"
+        ]
+      }
+    </script>
+
+    <!-- Netlify Identity: powers the /admin content-management login -->
+    <script defer src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Redirect invite/confirmation/recovery links to the admin panel so Identity can complete the flow.
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on('init', (user) => {
+          if (!user) {
+            window.netlifyIdentity.on('login', () => {
+              document.location.href = '/admin/';
+            });
+          }
+        });
+      }
+    </script>
+  </body>
+</html>
